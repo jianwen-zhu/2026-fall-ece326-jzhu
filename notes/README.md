@@ -36,7 +36,6 @@ generated from canonical Org-mode sources; do not edit generated notebooks here.
 - [lec20-22](lec20-22.ipynb)
 - [tutorial03](tutorial03.ipynb)
 - [async_addendum](async_addendum.ipynb)
-- [lec_async_modern_comparison](lec_async_modern_comparison.ipynb)
 
 ## Week 08: Functional Programming I
 

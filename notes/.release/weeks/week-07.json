@@ -26,8 +26,14 @@
   "notebooks": [
     "lec20-22.ipynb",
     "tutorial03.ipynb",
-    "async_addendum.ipynb",
-    "lec_async_modern_comparison.ipynb"
+    "async_addendum.ipynb"
   ],
-  "assets": []
+  "assets": [],
+  "withdrawals": [
+    {
+      "notebook": "lec_async_modern_comparison.ipynb",
+      "date": "2026-11-29",
+      "reason": "Instructor requested removal of unintended supplementary material."
+    }
+  ]
 }
