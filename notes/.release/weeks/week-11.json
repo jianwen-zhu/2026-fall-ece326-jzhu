@@ -1,0 +1,47 @@
+{
+  "course": "ECE326",
+  "year": "2026",
+  "week": 11,
+  "title": "Continuations and probabilistic programming",
+  "source_revision": "74bdbf350d2a4fbab4cd92cdc96186767845d9f0",
+  "source_branch": "release/ece326/2026",
+  "source_state": "working-tree",
+  "source_input_sha256": {
+    "Makefile": "0b0f020ba47e7351bf6991ebad23963aa6558682aee83db0d194250c57b8e067",
+    "course.mk": "9019bf76abf3c4564102c43724f1ddb02b3e5187d2481f74004099478ff80c27",
+    "ece326/Makefile": "a09ab996fb7532c0ba6ba5764a7dfd86ebee55cf0edcf95c81ee86dd04661204",
+    "ece326/assets/grass.c": "bc70f52e28d5d3b071bce09b7c3ce364ccbde56af1e9d3686aedb104e305c9e3",
+    "ece326/assets/grass.py": "0496940e278593497083354ae57d472b84bc34e3ffa048830be4cf976412ddd0",
+    "ece326/assets/pyos7.py": "6ceea9dc6f701bfcc9b5a8c5ea92455a50e6e15f4922c8c1950276edf5571075",
+    "ece326/assets/run-cps.py": "8799d82a06817c39ec62a81e595763bbdf0c596d9bc5f615f17233259d1f8312",
+    "ece326/assets/run-fork.c": "a972d9d993d769f94a7b61b16d0b6ed026ed60c39d76dc2b45930485fe82be17",
+    "ece326/assets/run-tinyos1.c": "3b94a37f9cd8aaf10bfbd8dca4a5e9706cf99fbb739ca467c45a6444ac82d6b2",
+    "ece326/assets/run-tinyos2.c": "981d1e7c01e9e90099ae27edd192838bd82a98e11270f035a49d7b555dcd4f14",
+    "ece326/assets/tinyos.c": "0acd8be3e2322f99644c30e71b6d2dac814503d6981b3f1b9bfd3188368f189b",
+    "ece326/assets/tinyos.h": "ee03249fddd947e8f7454f440b081c425b458a0338aba81ba2cfeb807e8cf518",
+    "ece326/continuations-probabilistic-programming.org": "2b04b7289fad1a127d521a0509b253a1c1065b03f58ec26c917cc661f89e999a",
+    "ece326/release.toml": "7db1930621995cf8847e676496d3f61505797e445db40458040ccfcbdc15d37c",
+    "requirements-dev.txt": "d52b1d6987abf21ba1a41481b191d33aafce645337923f526ff0d1b7bff209a8",
+    "tools/build_notebooks.py": "9e18307a35a65efab338546e6b1639a81a7b74d746b3e82a3ec06257aff2d78f",
+    "tools/notebook_assets.py": "bf221124e04a5cb23035361815cd93ab33099fd7853217bede7c4dd42b73ce5e",
+    "tools/org2nb.py": "ee6ae9dc7c8b7bb1d2e0343e72aebe100e0bab8ea34675d706067c346bc233c5",
+    "tools/publish_week.py": "ed18f043efebdb5107992083af16fd0ecfef1061f541c609d8ff508c4118d148",
+    "tools/render_handout_index.py": "6cbb670e8eaef47f2e2be3ea4ebd8ef7a63b445cf80ee75cc1a3d7e60e62bc3f",
+    "tools/validate_release.py": "a050b92a6d83ae5828be6adf94e48612f92f253775763381e8c4d570c850b7c0",
+    "year.mk": "0a9cb8ddefd30a1a9a0b4c6647b54bdfeea9d75d2b101e92f5ac70949fd8b299"
+  },
+  "notebooks": [
+    "lec32-34.ipynb"
+  ],
+  "assets": [
+    "grass.c",
+    "grass.py",
+    "pyos7.py",
+    "run-cps.py",
+    "run-fork.c",
+    "run-tinyos1.c",
+    "run-tinyos2.c",
+    "tinyos.c",
+    "tinyos.h"
+  ]
+}
