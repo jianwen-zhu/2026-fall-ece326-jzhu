@@ -49,7 +49,7 @@ generated from canonical Org-mode sources; do not edit generated notebooks here.
 ## Week 10: Tensor Programming and LLMs
 
 - [lec29-30](lec29-30.ipynb)
-- [llm-einsum](llm-einsum.ipynb)
+- [lec31](lec31.ipynb)
 
 ## Week 11: Continuations and probabilistic programming
 
