@@ -19,7 +19,7 @@
     "ece326/assets/run-tinyos2.c": "981d1e7c01e9e90099ae27edd192838bd82a98e11270f035a49d7b555dcd4f14",
     "ece326/assets/tinyos.c": "0acd8be3e2322f99644c30e71b6d2dac814503d6981b3f1b9bfd3188368f189b",
     "ece326/assets/tinyos.h": "ee03249fddd947e8f7454f440b081c425b458a0338aba81ba2cfeb807e8cf518",
-    "ece326/continuations-probabilistic-programming.org": "f55ba88f6ec11d5bbcee942b988a388604b3abe8d4608e294156d7b3a4e21dfd",
+    "ece326/continuations-probabilistic-programming.org": "9f44f4b61533e4f29d3a6358a2bf86c62e81041d2a227a4fb4b5321eaf7d2e33",
     "ece326/release.toml": "4f17ca0f156f15fa86de92c664f70004570b47e110856f1acf90ec9476055923",
     "requirements-dev.txt": "d52b1d6987abf21ba1a41481b191d33aafce645337923f526ff0d1b7bff209a8",
     "tools/build_notebooks.py": "9e18307a35a65efab338546e6b1639a81a7b74d746b3e82a3ec06257aff2d78f",
