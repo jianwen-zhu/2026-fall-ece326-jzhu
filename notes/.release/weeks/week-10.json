@@ -11,8 +11,8 @@
     "course.mk": "9019bf76abf3c4564102c43724f1ddb02b3e5187d2481f74004099478ff80c27",
     "ece326/Makefile": "a09ab996fb7532c0ba6ba5764a7dfd86ebee55cf0edcf95c81ee86dd04661204",
     "ece326/assets/resources/test_images.npy": "34e7ae78d9726db94f493500c490c20a52f08857b3b7997ce91b57d6a11c61ee",
-    "ece326/llm-einsum.org": "abd8ab8a05b917cb283745a4d773874f5c00b93eae8e5769fa5ae4311dd0e9a7",
-    "ece326/release.toml": "4f17ca0f156f15fa86de92c664f70004570b47e110856f1acf90ec9476055923",
+    "ece326/llm-einsum.org": "8f776b651cb658335e197aafc4e7386b75b606b3735055bdd4380fca12085a42",
+    "ece326/release.toml": "4d7a8c7eb0371d43b68d65a46280a9a23cf39ea682230ccb47309a61de994e61",
     "ece326/tensor-programming.org": "cac4f3a3bc688695fdcb574defc1ee69b1883e98742447f199001df6b10799ff",
     "requirements-dev.txt": "d52b1d6987abf21ba1a41481b191d33aafce645337923f526ff0d1b7bff209a8",
     "tools/build_notebooks.py": "9e18307a35a65efab338546e6b1639a81a7b74d746b3e82a3ec06257aff2d78f",
@@ -25,7 +25,7 @@
   },
   "notebooks": [
     "lec29-30.ipynb",
-    "lec31.ipynb"
+    "lec31-34.ipynb"
   ],
   "assets": [
     "resources/test_images.npy"
