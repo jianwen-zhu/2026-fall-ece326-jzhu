@@ -142,11 +142,12 @@ def prepare(directory, source):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--repetitions', type=int, default=100)
+    parser.add_argument('--repetitions', type=int, default=1000)
     parser.add_argument('--batches', type=int, default=5)
+    parser.add_argument('--runs', type=int, default=3)
     args = parser.parse_args()
-    if args.repetitions < 1 or args.batches < 1:
-        parser.error('repetitions and batches must be positive')
+    if min(args.repetitions, args.batches, args.runs) < 1:
+        parser.error('repetitions, batches and runs must be positive')
     with tempfile.TemporaryDirectory(prefix='continuation-benchmark-') as temporary:
         work = Path(temporary)
         prepare(work, Path.cwd())
@@ -156,16 +157,35 @@ def main():
         commands = {'OS fork': ['./bench-fork'],
                     'PyPy coroutine': ['pypy', 'bench-python.py'],
                     'C coroutine': ['./bench-tiny']}
-        print('20 warm-up searches; {} batches of {} searches; 23 wet cases checked per search.'
-              .format(args.batches, args.repetitions))
-        for name, command in commands.items():
-            result = subprocess.run(command + [str(args.repetitions), str(args.batches)],
-                                    cwd=work, stdout=subprocess.PIPE, text=True, check=True)
-            samples = [float(line) * 1e6 for line in result.stdout.splitlines()]
-            if len(samples) != args.batches:
-                raise ValueError('Unexpected timing output: ' + result.stdout)
-            print('{:16s}: median {:9.3f} us/search (batch means {:.3f}–{:.3f})'
-                  .format(name, statistics.median(samples), min(samples), max(samples)))
+        print('{} separate runs; 20 warm-up searches per process; {} batches of {} searches.'
+              .format(args.runs, args.batches, args.repetitions), flush=True)
+        print('23 wet cases checked per search. Times exclude executable/interpreter startup.',
+              flush=True)
+        medians = {name: [] for name in commands}
+        for run in range(args.runs):
+            print('Run {}'.format(run + 1), flush=True)
+            # Rotate execution order to reduce systematic order effects.
+            names = list(commands)
+            names = names[run % 3:] + names[:run % 3]
+            for name in names:
+                result = subprocess.run(commands[name] + [str(args.repetitions), str(args.batches)],
+                                        cwd=work, stdout=subprocess.PIPE, text=True, check=True)
+                samples = [float(line) * 1e6 for line in result.stdout.splitlines()]
+                if len(samples) != args.batches:
+                    raise ValueError('Unexpected timing output: ' + result.stdout)
+                medians[name].append(statistics.median(samples))
+                print('{:16s}: median {:9.3f} us/search (batch means {:.3f}–{:.3f})'
+                      .format(name, statistics.median(samples), min(samples), max(samples)),
+                      flush=True)
+        print('Across runs (median of run medians; range of run medians):')
+        for name, values in medians.items():
+            print('{:16s}: {:.3f} us/search ({:.3f}–{:.3f})'
+                  .format(name, statistics.median(values), min(values), max(values)))
+        for name in ('OS fork', 'PyPy coroutine'):
+            ratios = [value / tiny for value, tiny in
+                      zip(medians[name], medians['C coroutine'])]
+            print('{} / C coroutine: median {:.0f}x ({:.0f}–{:.0f}x across runs)'
+                  .format(name, statistics.median(ratios), min(ratios), max(ratios)))
 
 
 if __name__ == '__main__':
